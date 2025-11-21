@@ -1,0 +1,55 @@
+MODELO LÓGICO - BASE DE DATOS GEOESPACIAL ITCR
+===============================================
+
+Este archivo documenta el modelo lógico creado en modelo_logico.drawio
+
+ENTIDADES Y ATRIBUTOS:
+----------------------
+
+1. AULA
+   - id_aula: INTEGER (PK)
+   - nombre: VARCHAR
+   - capacidad: INTEGER
+   - edificio: VARCHAR
+   - tipo: VARCHAR
+   - geometry: POLYGON
+
+2. CURSO
+   - id_curso: INTEGER (PK)
+   - nombre: VARCHAR
+   - codigo: VARCHAR
+
+3. PROFESOR
+   - id_profesor: INTEGER (PK)
+   - nombre: VARCHAR
+   - departamento: VARCHAR
+
+4. ESTUDIANTE
+   - id_estudiante: INTEGER (PK)
+   - nombre: VARCHAR
+   - carrera: VARCHAR
+
+5. HORARIO
+   - id_horario: INTEGER (PK)
+   - id_curso: INTEGER (FK -> Curso)
+   - id_profesor: INTEGER (FK -> Profesor)
+   - id_aula: INTEGER (FK -> Aula)
+   - dia: VARCHAR
+   - hora_inicio: TIME
+   - hora_fin: TIME
+
+6. MATRICULA
+   - id_estudiante: INTEGER (FK -> Estudiante)
+   - id_curso: INTEGER (FK -> Curso)
+
+RELACIONES:
+-----------
+- Horario -> Curso (Muchos a Uno)
+- Horario -> Profesor (Muchos a Uno)
+- Horario -> Aula (Muchos a Uno)
+- Matricula -> Estudiante (Muchos a Uno)
+- Matricula -> Curso (Muchos a Uno)
+
+NOTA: Para obtener el PNG del modelo, abra modelo_logico.drawio en draw.io
+y expórtelo manualmente como PNG a proyecto/entregables/modelo_logico.png
+

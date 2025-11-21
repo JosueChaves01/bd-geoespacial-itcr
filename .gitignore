@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Logs
+*.log
+logs/*.log
+!logs/.gitkeep
+
+# Archivos temporales
+*.tmp
+*.temp
+*~
+.DS_Store
+Thumbs.db
+
+# Archivos de base de datos
+*.db
+*.sqlite
+*.sqlite3
+
+# Archivos de configuración local
+.env
+.env.local
+
+# Archivos de QGIS temporales
+*.qgs~
+*.qgz~
+
+# Archivos comprimidos temporales
+*.zip.tmp
+
+# Archivos de sistema
+desktop.ini
+
